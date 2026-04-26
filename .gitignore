@@ -18,5 +18,8 @@ reports/
 *.sqlite
 *.sqlite3
 
+BREAK_RUN_ARCHITECTURE.md
+INTERVIEW_GUIDE.md
+
 .DS_Store
 Thumbs.db
