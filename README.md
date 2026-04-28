@@ -2,7 +2,6 @@
 
 A minimal Python health-check tool for NVMe SSD validation. It reads NVMe SMART telemetry with `nvme-cli`, scans kernel logs for storage errors when `dmesg` is available, classifies the result, and writes a Markdown report.
 
-The project is intentionally small enough to explain in an interview while still showing the validation workflow used for enterprise SSDs: collect device health, check OS-visible errors, classify risk, and keep a report.
 
 ## Features
 
